@@ -1,0 +1,14 @@
+{
+  "challenge_module": "DesignsIIOctSymChallenge",
+  "solution_module": "DesignsIIOctSymSolution",
+  "theorem_names": [
+    "DesignsII.oct_lattice_sym_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
