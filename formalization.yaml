@@ -48,9 +48,10 @@ sources:
     id: "arXiv:1802.05900"
     type: "paper"
     location: "arXiv:1802.05900v1 (the only version): Section 5.1, Definitions 5.1 (null) and 5.2 (symmetric characteristic vectors), Lemma 5.4 (oct:lattice); Definitions 2.9 (extendability), 2.14 (adapted), 2.29 (the action on G^(Σ^B)) and 2.33 (symmetric)"
-    relationship: "other"
+    relationship: "formalizes"
     note: >-
-      Refutes Lemma 5.4 as stated, by an explicit counterexample satisfying all of its
+      Formalizes the statement of Lemma 5.4 (OctLatticeSymProp, case B = R) and refutes it as
+      stated, by an explicit counterexample satisfying all of its
       hypotheses. The symmetric statement is formalized for B = R only, which is the case the
       counterexample needs (here B = R = Fin 2). In the author's reading the proof breaks at the
       claim, in the proof of Lemma 5.4, that each (Φ^(j−1), L^j) is ((2r)^(−jrs)ω, s−3j)-
